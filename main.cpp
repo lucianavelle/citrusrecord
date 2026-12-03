@@ -30,15 +30,31 @@ void binomial_small() {
     (void)result;
 }
 
+void product_range() {
+    int acc = 1;
+    for (int i = 1; i <= 5; ++i) acc *= i;
+    (void)acc;
+}
+
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int bright_hollow();
-extern "C" void silver_crescent();
-extern "C" void ivory_delta();
+extern "C" void quiet_hollow();
+extern "C" void mellow_spruce();
 
 int main() {
     center_digit();
     vector_max();
     binomial_small();
-    silver_crescent();
-    ivory_delta();
+    product_range();
+    count_multiples();
+    quiet_hollow();
+    mellow_spruce();
     return bright_hollow();
 }
