@@ -44,9 +44,25 @@ void count_multiples() {
     (void)count;
 }
 
+void square_value() {
+    int x = 12;
+    int square = x * x;
+    (void)square;
+}
+
+void char_frequency() {
+    std::string text = "banana";
+    int count = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == 'a') count += 1;
+    }
+    (void)count;
+}
+
 extern "C" int bright_hollow();
-extern "C" void quiet_hollow();
-extern "C" void mellow_spruce();
+extern "C" void mellow_marble();
+extern "C" void swift_beacon();
+extern "C" void bright_kite();
 
 int main() {
     center_digit();
@@ -54,7 +70,10 @@ int main() {
     binomial_small();
     product_range();
     count_multiples();
-    quiet_hollow();
-    mellow_spruce();
+    square_value();
+    char_frequency();
+    mellow_marble();
+    swift_beacon();
+    bright_kite();
     return bright_hollow();
 }
